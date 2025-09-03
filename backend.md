@@ -72,7 +72,7 @@ Backend Engineer with \textbf{3 years} of experience in cloud-native microservic
 \section{Technical Skills}
 
 \textbf{Languages:} Java, Python\\[2pt]
-\textbf{Frameworks:} Spring Boot APIs, , Spring MVC, Apache Kafka, JPA, Hibernate\\[2pt]
+\textbf{Frameworks:} Spring Boot APIs, Spring Reactive, Spring MVC, Apache Kafka, JPA, Hibernate\\[2pt]
 \textbf{Databases:} SQL, NOSQL, Google Firestore, BigQuery\\[2pt]
 \textbf{Cloud \& DevOps:} Google Cloud Platform (GCP), AWS, Docker, Kubernetes, Terraform, CI/CD\\[2pt]
 \textbf{Testing \& Tools:} Unit Testing (JUnit), TDD, Integration Testing, Maven, Git, Grafana, Prometheus, Linux\\[2pt]
